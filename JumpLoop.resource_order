@@ -5,9 +5,10 @@
     {"name":"oGround","order":6,"path":"objects/oGround/oGround.yy",},
     {"name":"oPlayer","order":5,"path":"objects/oPlayer/oPlayer.yy",},
     {"name":"oSpike","order":7,"path":"objects/oSpike/oSpike.yy",},
+    {"name":"sSound","order":9,"path":"sounds/sSound/sSound.yy",},
     {"name":"sFlag","order":2,"path":"sprites/sFlag/sFlag.yy",},
     {"name":"sGround","order":3,"path":"sprites/sGround/sGround.yy",},
     {"name":"sPlayer","order":1,"path":"sprites/sPlayer/sPlayer.yy",},
-    {"name":"Sprite4","order":4,"path":"sprites/Sprite4/Sprite4.yy",},
+    {"name":"sSpike","order":4,"path":"sprites/sSpike/sSpike.yy",},
   ],
 }
