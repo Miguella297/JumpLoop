@@ -1,6 +1,10 @@
 {
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
+    {"name":"oFlag","order":8,"path":"objects/oFlag/oFlag.yy",},
+    {"name":"oGround","order":6,"path":"objects/oGround/oGround.yy",},
+    {"name":"oPlayer","order":5,"path":"objects/oPlayer/oPlayer.yy",},
+    {"name":"oSpike","order":7,"path":"objects/oSpike/oSpike.yy",},
     {"name":"sFlag","order":2,"path":"sprites/sFlag/sFlag.yy",},
     {"name":"sGround","order":3,"path":"sprites/sGround/sGround.yy",},
     {"name":"sPlayer","order":1,"path":"sprites/sPlayer/sPlayer.yy",},
